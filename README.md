@@ -1,20 +1,26 @@
 # 🎓 CampusGPT – AI-Powered Academic PDF Assistant
 
-CampusGPT is an AI-powered academic assistant that allows students to upload academic PDF documents and ask questions about their content. It uses Retrieval-Augmented Generation (RAG) to retrieve relevant information and generate context-aware answers with source references.
+CampusGPT is an AI-powered academic assistant that allows students to upload academic PDF documents and ask questions about their content. It uses **Retrieval-Augmented Generation (RAG)** to retrieve relevant information and generate context-aware answers with source references.
 
 🔗 **Live Demo:** https://campusgpt-sf8ignprawstygzsymmb7u.streamlit.app/
+
+## 📸 Application Preview
+
+![CampusGPT Dashboard](campusgpt-dashboard.png)
+
+*AI-generated visual preview representing the CampusGPT interface.*
 
 ## 🚀 Features
 
 - **Multiple PDF Upload:** Upload and process multiple academic PDF documents.
-- **AI-Powered Question Answering:** Ask questions in natural language.
+- **AI-Powered Question Answering:** Ask questions about uploaded documents using natural language.
 - **RAG Pipeline:** Retrieves relevant document content before generating answers.
 - **Hybrid Search:** Combines semantic vector search and keyword-based retrieval.
 - **FAISS Vector Database:** Efficient similarity search over document embeddings.
 - **Source References:** Displays source PDF names and page numbers.
 - **Document Management:** Process and delete uploaded PDFs.
 - **Chat History:** Create, rename, and manage conversations.
-- **Persistent Local Storage:** Saves document indexes and conversation data locally.
+- **Local Data Persistence:** Stores document indexes and conversation data locally.
 
 ## 🛠️ Tech Stack
 
@@ -51,7 +57,7 @@ CampusGPT/
 ├── README.md              # Project documentation
 ├── .gitignore             # Ignored files
 │
-├── storage/               # Local indexes and chat data
+├── storage/               # Runtime indexes and chat data
 ├── uploads/               # Uploaded PDF documents
 └── venv/                  # Python virtual environment
 ```
@@ -131,13 +137,14 @@ https://campusgpt-sf8ignprawstygzsymmb7u.streamlit.app/
 
 - Store API keys securely using environment variables or Streamlit Secrets.
 - Do not upload confidential academic or personal documents.
-- Local storage on Streamlit Community Cloud is ephemeral; uploaded files, indexes, and chat history are not guaranteed to persist across restarts or redeployments.
+- Local storage is used for uploaded PDFs, indexes, and chat history.
+- Streamlit Community Cloud local storage is ephemeral. Uploaded files, indexes, and chat history are not guaranteed to persist across restarts or redeployments.
 
 ## 👨‍💻 Author
 
 **Sreeharsha Medipally**
 
 - GitHub: https://github.com/MedipallySreeharsha
-- Project: CampusGPT
+- Project: [CampusGPT](https://github.com/MedipallySreeharsha/CampusGPT)
 
 ---
