@@ -6,7 +6,7 @@ CampusGPT is an AI-powered academic assistant that allows students to upload aca
 
 ## 📸 Application Preview
 
-![CampusGPT Dashboard](campusgpt-dashboard.png)
+![CampusGPT Dashboard](campusgpt-dashboard.png.png)
 
 *AI-generated visual preview representing the CampusGPT interface.*
 
